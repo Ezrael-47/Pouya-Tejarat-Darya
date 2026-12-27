@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="پویا تجارت دریا؛ تأمین، واردات و صادرات کالا.">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-i18n="page_title">پویا تجارت دریا | تجارت بین‌الملل</title>
+    
+    <!-- فونت‌ها و آیکون‌ها -->
+    <link href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css" rel="stylesheet" type="text/css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    
+
+    <!-- لینک به فایل CSS -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="enhancements.css?v=5">
+<style>
+
+</style></head>
+<body>
+
+    <!-- ==================== هدر ==================== -->
+    <header id="header">
+        <div class="container header-inner">
+            <a href="#" class="logo" data-aos="fade-left">
+                <img class="brand-logo" src="لوگو.webp" alt="لوگوی پویا تجارت دریا" data-i18n-alt="logo_alt">
+            </a>
+            <nav class="nav-links">
+                <a href="#home" data-i18n="nav_home">خانه</a>
+                <a href="#services" data-i18n="nav_services">خدمات</a>
+                <a href="#gallery" data-i18n="nav_gallery">گالری</a>
+                <a href="#about" data-i18n="nav_about">درباره ما</a>
+                <a href="#team" data-i18n="nav_team">اعضای تیم</a>
+                <a href="#contact" data-i18n="nav_contact">تماس</a>
+            </nav>
+            <div class="header-actions">
+                <div class="language-picker">
+                  <span class="language-flag" id="selectedLanguageFlag">🇮🇷</span>
+                  <select id="languageSelect" class="lang-select" aria-label="انتخاب زبان" data-i18n-aria="language_select">
+                    <option value="fa" data-flag="🇮🇷">🇮🇷 فارسی</option>
+                    <option value="en" data-flag="🇺🇸">🇺🇸 English</option>
+                    <option value="ar" data-flag="🇸🇦">🇸🇦 العربية</option>
+                    <option value="ru" data-flag="🇷🇺">🇷🇺 Русский</option>
+                  </select>
+                </div>
+                <button class="menu-toggle"><i class="fas fa-bars"></i></button>
+            </div>
+        </div>
+    </header>
+
+    <!-- ==================== هیرو (Parallax) ==================== -->
+    <section class="hero" id="home">
+        <div class="hero-bg" style="background-image: url('صادرات.jpeg');"></div>
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <h1 class="hero-title" data-aos="fade-up" data-aos-duration="1000">
+                <span data-i18n="hero_title_1">از تجربه تا</span> <br>
+                <span class="highlight" data-i18n="hero_title_2">تجارت جهانی</span>
+            </h1>
+            <p class="hero-subtitle" data-aos="fade-up" data-aos-delay="200" data-i18n="hero_desc">
+                پویا تجارت، شریک مطمئن شما در تأمین، واردات و صادرات کالا.
+            </p>
+            <div class="hero-buttons" data-aos="fade-up" data-aos-delay="400">
+                <a href="#contact" class="btn btn-primary" data-i18n="btn_consult">درخواست مشاوره</a>
+                <a href="#gallery" class="btn btn-outline" data-i18n="btn_products">مشاهده محصولات</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- اطلاعات بازار: مقادیر صرفاً نمایشی هستند و نرخ زنده محسوب نمی‌شوند -->
+
+    <!-- ==================== خدمات ==================== -->
+    <section class="services" id="services">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-label" data-i18n="services_sub">حوزه‌های فعالیت</span>
+                <h2 data-i18n="services_title">تأمین، واردات و صادرات</h2>
+            </div>
+            <div class="services-grid">
+                <div class="service-card glass" data-aos="fade-up" data-aos-delay="100">
+                    <div class="service-icon"><i class="fas fa-ship" aria-hidden="true"></i></div>
+                    <h3 data-i18n="export_title">صادرات</h3>
+                    <p data-i18n="export_desc">رب گوجه‌فرنگی، خرما، سنگ ساختمانی، کاشی و سرامیک.</p>
+                </div>
+                <div class="service-card glass" data-aos="fade-up" data-aos-delay="200">
+                    <div class="service-icon"><i class="fas fa-truck-ramp-box" aria-hidden="true"></i></div>
+                    <h3 data-i18n="import_title">واردات</h3>
+                    <p data-i18n="import_desc">تلفن همراه و چوب.</p>
+                </div>
+                <div class="service-card glass" data-aos="fade-up" data-aos-delay="300">
+                    <div class="service-icon"><i class="fas fa-handshake" aria-hidden="true"></i></div>
+                    <h3 data-i18n="consult_title">مشاوره بازرگانی</h3>
+                    <p data-i18n="consult_desc">راهنمایی کامل در امور گمرکی و بازارشناسی.</p>
+                </div>
+            </div>
+        </div>
+    </section>    <!-- ==================== گالری محصولات ==================== -->
+    <section class="gallery" id="gallery">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label" data-i18n="gallery_sub">گالری محصولات</span>
+                <h2 data-i18n="gallery_title">گالری محصولات و کالاهای تجاری</h2>
+                <p class="demo-data-note" data-i18n="gallery_note">محصولات مجموعه را در گروه‌های خرما، محصولات کشاورزی، سنگ طبیعی و محصولات دکوراتیو مشاهده کنید.</p>
+            </div>
+
+            <div class="gallery-experience" id="galleryExperience">
+                <div class="gallery-filter-row">
+                    <div class="gallery-toolbar" aria-label="دسته‌بندی محصولات" data-i18n-aria="gallery_filters">
+                        <button type="button" class="gallery-chip is-active" data-filter="all" aria-pressed="true"><span data-i18n="filter_all">همه محصولات</span> <span class="gallery-chip-count" data-count="all">19</span></button>
+                        <button type="button" class="gallery-chip" data-filter="dates" aria-pressed="false"><span data-i18n="filter_dates">خرما و فرآورده‌ها</span> <span class="gallery-chip-count" data-count="dates">4</span></button>
+                        <button type="button" class="gallery-chip" data-filter="agriculture" aria-pressed="false"><span data-i18n="filter_agriculture">محصولات کشاورزی</span> <span class="gallery-chip-count" data-count="agriculture">5</span></button>
+                        <button type="button" class="gallery-chip" data-filter="stone" aria-pressed="false"><span data-i18n="filter_stone">سنگ طبیعی و اسلب</span> <span class="gallery-chip-count" data-count="stone">8</span></button>
+                        <button type="button" class="gallery-chip" data-filter="bath" aria-pressed="false"><span data-i18n="filter_bath">روشویی و دکوراتیو</span> <span class="gallery-chip-count" data-count="bath">2</span></button>
+                    </div>
+                    <label class="gallery-search" for="gallerySearch">
+                        <i class="fas fa-search" aria-hidden="true"></i>
+                        <input id="gallerySearch" type="search" placeholder="جست‌وجو در محصولات..." data-i18n-placeholder="gallery_search" autocomplete="off" spellcheck="false">
+                        <kbd>⌕</kbd>
+                    </label>
+                </div>
+                <div class="gallery-result-meta" aria-live="polite">
+                    <span id="galleryResultCount">۱۹ محصول</span>
+                    <span id="galleryResultCategory">نمایش همه دسته‌بندی‌ها</span>
+                </div>
+
+                <div class="gallery-spotlight" aria-live="polite">
+                    <button type="button" class="spotlight-nav prev" id="spotlightPrev" aria-label="مورد قبلی" data-i18n-aria="spotlight_prev"><i class="fas fa-chevron-right"></i></button>
+                    <div class="spotlight-stage">
+                        <div class="spotlight-media">
+                            <img id="spotlightImage" src="P1.webp" alt="نمای شاخص محصولات" width="750" height="562" decoding="async" fetchpriority="high">
+                        </div>
+                        <div class="spotlight-copy">
+                            <span class="spotlight-kicker" id="spotlightCategory">خرما و بسته‌بندی</span>
+                            <h3 id="spotlightTitle" data-i18n="spotlight_default_title">محصولات منتخب</h3>
+                            <p id="spotlightDesc" data-i18n="spotlight_default_desc">محصولات منتخب پویا تجارت دریا را مشاهده کنید.</p>
+                            <div class="spotlight-actions">
+                                <a id="spotlightLink" class="btn btn-primary" href="#contact" data-i18n="spotlight_related_section">درخواست اطلاعات محصول</a>
+                                <button type="button" class="btn btn-outline" id="spotlightOpen" data-i18n="spotlight_show_large">نمایش بزرگ</button>
+                            </div>
+                            <div class="spotlight-thumbs" id="spotlightThumbs" aria-label="انتخاب تصویر شاخص" data-i18n-aria="gallery_filters"></div>
+                        </div>
+                    </div>
+                    <button type="button" class="spotlight-nav next" id="spotlightNext" aria-label="مورد بعدی" data-i18n-aria="spotlight_next"><i class="fas fa-chevron-left"></i></button>
+                </div>
+
+                <div class="gallery-grid" id="productGalleryGrid"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== درباره ما ==================== -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-content" data-aos="fade-left">
+                    <span class="section-label" data-i18n="about_sub">مزیت‌های کلیدی</span>
+                    <h2 data-i18n="about_title">همراه تجاری شما در مسیر تأمین تا تجارت جهانی</h2>
+                    <p class="about-company-intro" data-i18n="about_intro">پویا تجارت دریا در حوزه تجارت بین‌الملل، تأمین کالا، واردات و صادرات فعالیت می‌کند. تمرکز ما بر شناخت نیاز مشتری، معرفی شفاف محصولات و همراهی در مراحل هماهنگی تجاری است؛ از بررسی درخواست و انتخاب کالا تا پیگیری امور اجرایی و حمل.</p>
+                    <div class="about-focus-tags" aria-label="حوزه‌های فعالیت شرکت" data-i18n-aria="services_sub">
+                        <span><i class="fas fa-ship" aria-hidden="true"></i> <span data-i18n="focus_export">صادرات و بازارهای هدف</span></span>
+                        <span><i class="fas fa-boxes-stacked" aria-hidden="true"></i> <span data-i18n="focus_import">تأمین و واردات کالا</span></span>
+                        <span><i class="fas fa-handshake" aria-hidden="true"></i> <span data-i18n="focus_consult">مشاوره بازرگانی</span></span>
+                    </div>
+                    <div class="features">
+                        <div class="feature" data-aos="fade-up" data-aos-delay="100">
+                            <i class="fas fa-shield-alt"></i>
+                            <div>
+                                <h4 data-i18n="feat1_title">امنیت تعاملات</h4>
+                                <p data-i18n="feat1_desc">شفافیت در مشخصات کالا، مراحل سفارش و هماهنگی‌های اجرایی.</p>
+                            </div>
+                        </div>
+                        <div class="feature" data-aos="fade-up" data-aos-delay="200">
+                            <i class="fas fa-globe"></i>
+                            <div>
+                                <h4 data-i18n="feat2_title">شبکه تأمین قوی</h4>
+                                <p data-i18n="feat2_desc">بررسی گزینه‌های تأمین و توجه به نیاز بازار مقصد.</p>
+                            </div>
+                        </div>
+                        <div class="feature" data-aos="fade-up" data-aos-delay="300">
+                            <i class="fas fa-chart-line"></i>
+                            <div>
+                                <h4 data-i18n="feat3_title">راهکارهای اقتصادی</h4>
+                                <p data-i18n="feat3_desc">بررسی نیاز سفارش و ارائه مسیر مناسب برای پیگیری درخواست.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image" data-aos="fade-right">
+                    <img src="مشاوره کسب و کار.jpeg" alt="جلسه مشاوره بازرگانی" data-i18n-alt="about_image_alt">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== تماس با ما ==================== -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="contact-header" data-aos="fade-up">
+                <span class="section-label" data-i18n="contact_sub">با ما در ارتباط باشید</span>
+                <h2 data-i18n="contact_title">برای شروع یک همکاری خوب، با ما صحبت کنید.</h2>
+            </div>
+            <div class="contact-form-wrapper" data-aos="fade-up" data-aos-delay="200">
+                <form id="contactForm">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label data-i18n="form_name">نام و نام خانوادگی</label>
+                            <input name="name" type="text" autocomplete="name" required data-i18n-placeholder="placeholder_name"> 
+                        </div>
+                        <div class="form-group">
+                            <label data-i18n="form_email">ایمیل</label>
+                            <input name="email" type="email" autocomplete="email" required dir="ltr" data-i18n-placeholder="placeholder_email">
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label data-i18n="form_phone">شماره تماس</label>
+                            <input name="phone" type="tel" autocomplete="tel" dir="ltr" data-i18n-placeholder="placeholder_phone">
+                        </div>
+                        <div class="form-group">
+                            <label data-i18n="form_subject">موضوع</label>
+                            <input name="subject" type="text" data-i18n-placeholder="placeholder_subject">
+                        </div>
+                    </div>
+                    <div class="form-group full-width">
+                        <label data-i18n="form_msg">پیام شما</label>
+                        <textarea name="message" required data-i18n-placeholder="placeholder_message"></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary submit-btn" data-i18n="form_submit">ارسال درخواست</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- ویترین تصویری تجارت بین‌الملل و لجستیک -->
+    <section class="trade-visual-showcase" id="trade-visuals" aria-labelledby="trade-visuals-title">
+      <div class="container">
+        <div class="trade-showcase-heading">
+          <span class="section-label" data-i18n="trade_label">GLOBAL TRADE • LOGISTICS</span>
+          <h2 id="trade-visuals-title" data-i18n="trade_title">تجارت، حمل‌ونقل و ارتباط با بازارهای جهانی</h2>
+          <p data-i18n="trade_desc">نگاهی تصویری به مسیرهای تجارت بین‌الملل؛ از آماده‌سازی کالا تا حمل و تحویل در مقصد.</p>
+        </div>
+        <div class="trade-visual-grid">
+          <article class="trade-visual-card trade-visual-card--export">
+            <img src="صادرات.jpeg" alt="کشتی کانتینری و عملیات صادرات در بندر" data-i18n-alt="trade_export_alt" width="1402" height="1122" loading="lazy" decoding="async">
+            <div class="trade-visual-shade"></div>
+            <div class="trade-glass-panel">
+              <span class="trade-glass-kicker"><i class="fas fa-globe-asia" aria-hidden="true"></i> <span data-i18n="trade_export_kicker">EXPORT & GLOBAL TRADE</span></span>
+              <h3 data-i18n="trade_export_title">صادرات؛ از مبدأ تا مقصد</h3>
+              <p data-i18n="trade_export_desc">معرفی کالاهای صادراتی و هماهنگی مراحل تجاری، اسناد و حمل‌ونقل با توجه به نیاز سفارش و بازار مقصد.</p>
+              <a href="#workflow" class="trade-glass-link"><span data-i18n="trade_export_link">آشنایی با مراحل همکاری</span> <i class="fas fa-arrow-left" aria-hidden="true"></i></a>
+            </div>
+          </article>
+          <article class="trade-visual-card trade-visual-card--shipping">
+            <img src="عکس 5.webp" alt="کشتی‌های کانتینری در بندر و پایانه لجستیکی" data-i18n-alt="trade_shipping_alt" width="2048" height="768" loading="lazy" decoding="async">
+            <div class="trade-visual-shade"></div>
+            <div class="trade-glass-panel">
+              <span class="trade-glass-kicker"><i class="fas fa-anchor" aria-hidden="true"></i> <span data-i18n="trade_shipping_kicker">SHIPPING & SUPPLY CHAIN</span></span>
+              <h3 data-i18n="trade_shipping_title">حمل‌ونقل و زنجیره تأمین</h3>
+              <p data-i18n="trade_shipping_desc">توجه به مسیر حمل، زمان‌بندی، آماده‌سازی سفارش و هماهنگی مراحل تحویل، بخش مهمی از تجربه همکاری تجاری است.</p>
+              <a href="#contact" class="trade-glass-link"><span data-i18n="trade_shipping_link">ثبت درخواست همکاری</span> <i class="fas fa-arrow-left" aria-hidden="true"></i></a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== فوتر ==================== -->
+    
+
+    <section class="trade-workflow extra-section" id="workflow">
+      <div class="container">
+        <div class="section-header"><span class="section-label" data-i18n="workflow_label">TRADE PROCESS</span><h2 data-i18n="workflow_title">مراحل همکاری تجاری</h2><p data-i18n="workflow_desc">مسیر شفاف همکاری از ثبت درخواست تا تحویل کالا.</p></div>
+        <ol class="workflow-list">
+          <li><b>۱</b><span data-i18n="step_1">دریافت درخواست مشتری</span></li><li><b>۲</b><span data-i18n="step_2">بررسی نیاز و محصول</span></li><li><b>۳</b><span data-i18n="step_3">تأمین کالا</span></li><li><b>۴</b><span data-i18n="step_4">مذاکره و توافق</span></li><li><b>۵</b><span data-i18n="step_5">امور گمرکی</span></li><li><b>۶</b><span data-i18n="step_6">حمل‌ونقل</span></li><li><b>۷</b><span data-i18n="step_7">تحویل کالا</span></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- امکانات تکمیلی؛ داده‌های تجاری تأییدنشده به‌صورت شفاف مشخص شده‌اند -->
+    
+    <section class="extra-section faq-section" id="faq"><div class="container"><div class="section-header"><span class="section-label" data-i18n="faq_label">FAQ</span><h2 data-i18n="faq_title">پرسش‌های متداول</h2></div><div class="faq-list">
+      <details><summary data-i18n="faq_q1">برای شروع همکاری چه اطلاعاتی لازم است؟</summary><p data-i18n="faq_a1">نوع کالا، مشخصات فنی، مقدار موردنیاز، کشور مبدأ یا مقصد و زمان‌بندی مدنظر را از طریق فرم تماس ارسال کنید.</p></details>
+      <details><summary data-i18n="faq_q2">آیا امکان درخواست استعلام قیمت وجود دارد؟</summary><p data-i18n="faq_a2">بله؛ درخواست خود را با مشخصات کالا و حجم سفارش ارسال کنید تا از طریق راه ارتباطی ثبت‌شده پیگیری شود.</p></details>
+      <details><summary data-i18n="faq_q3">آیا قیمت‌ها و نرخ‌های بازار سایت زنده هستند؟</summary><p data-i18n="faq_a3">در این نسخه اتصال API بازار فعال نیست؛ بنابراین قیمت یا نرخ زنده بازار در سایت نمایش داده نمی‌شود.</p></details>
+      <details><summary data-i18n="faq_q4">چگونه می‌توانم درباره شرایط حمل و تحویل اطلاعات بگیرم؟</summary><p data-i18n="faq_a4">شرط تحویل پیشنهادی و کشور مقصد را در درخواست خود ذکر کنید تا شرایط مرتبط بررسی شود.</p></details>
+    </div></div></section>
+<section class="extra-section team-section" id="team">
+      <div class="container">
+        <div class="section-header"><span class="section-label" data-i18n="team_label">OUR TEAM</span><h2 data-i18n="team_title">اعضای تیم</h2><p data-i18n="team_desc">آشنایی با افرادی که فعالیت‌های پویا تجارت دریا را هماهنگ می‌کنند.</p></div>
+        <div class="team-grid">
+          <article class="team-card"><img src="حسن ناصری.jpg" alt="حسن ناصری" data-i18n-alt="team_name_hassan"><h3 data-i18n="team_name_hassan">حسن ناصری</h3><span data-i18n="role_ceo">مدیرعامل</span></article>
+          <article class="team-card"><img src="امین کریمی.jpg" alt="امین کریمی" data-i18n-alt="team_name_amin"><h3 data-i18n="team_name_amin">امین کریمی</h3><span data-i18n="role_commercial">مدیر بازرگانی</span></article>
+          <article class="team-card"><img src="شیرین لک.jpg" alt="شیرین لک" data-i18n-alt="team_name_shirin"><h3 data-i18n="team_name_shirin">شیرین لک</h3><span data-i18n="role_expert">کارشناس بازرگانی</span></article>
+        </div>
+      </div>
+    </section>
+    <section class="extra-section partner-flags"><div class="container"><div class="section-header"><span class="section-label" data-i18n="network_label">TRADE NETWORK</span><h2 data-i18n="network_title">کشورهای هدف تجاری</h2></div>
+      <div class="flags-grid">
+        <div><img src="https://flagcdn.com/w160/ae.png" alt="پرچم امارات" data-i18n-alt="flag_ae_alt"><span data-i18n="country_ae">امارات متحده عربی</span></div>
+        <div><img src="https://flagcdn.com/w160/by.png" alt="پرچم بلاروس" data-i18n-alt="flag_by_alt"><span data-i18n="country_by">بلاروس</span></div>
+        <div><img src="https://flagcdn.com/w160/tr.png" alt="پرچم ترکیه" data-i18n-alt="flag_tr_alt"><span data-i18n="country_tr">ترکیه</span></div>
+        <div><img src="https://flagcdn.com/w160/ru.png" alt="پرچم روسیه" data-i18n-alt="flag_ru_alt"><span data-i18n="country_ru">روسیه</span></div>
+        <div><img src="https://flagcdn.com/w160/iq.png" alt="پرچم عراق" data-i18n-alt="flag_iq_alt"><span data-i18n="country_iq">عراق</span></div>
+        <div><img src="https://flagcdn.com/w160/om.png" alt="پرچم عمان" data-i18n-alt="flag_om_alt"><span data-i18n="country_om">عمان</span></div>
+        <div><img src="https://flagcdn.com/w160/qa.png" alt="پرچم قطر" data-i18n-alt="flag_qa_alt"><span data-i18n="country_qa">قطر</span></div>
+        <div><img src="https://flagcdn.com/w160/in.png" alt="پرچم هند" data-i18n-alt="flag_in_alt"><span data-i18n="country_in">هند</span></div>
+      </div>
+    </div></section>
+
+    <section class="company-story-section extra-section" id="company-profile" aria-labelledby="company-profile-title">
+      <div class="container">
+        <div class="company-story-panel">
+          <div class="company-story-heading">
+            <span class="section-label" data-i18n="company_label">ABOUT POUYA TEJARAT DARYA</span>
+            <h2 id="company-profile-title" data-i18n="company_title">درباره شرکت پویا تجارت دریا</h2>
+            <p data-i18n="company_intro">پویا تجارت دریا با تمرکز بر تأمین و مبادلات بازرگانی، زمینه همکاری در حوزه‌های متنوع واردات و صادرات را فراهم می‌کند. این وب‌سایت برای معرفی حوزه‌های فعالیت، نمایش محصولات و ساده‌تر کردن ارتباط با متقاضیان همکاری طراحی شده است.</p>
+          </div>
+          <div class="company-story-cards">
+            <article class="company-story-card">
+              <span class="company-story-icon"><i class="fas fa-box-open" aria-hidden="true"></i></span>
+              <h3 data-i18n="company_export_title">حوزه صادرات</h3>
+              <p data-i18n="company_export_desc">رب گوجه‌فرنگی، خرما، سنگ ساختمانی، کاشی و سرامیک از گروه کالاهای معرفی‌شده برای صادرات هستند.</p>
+            </article>
+            <article class="company-story-card">
+              <span class="company-story-icon"><i class="fas fa-truck-ramp-box" aria-hidden="true"></i></span>
+              <h3 data-i18n="company_import_title">حوزه واردات</h3>
+              <p data-i18n="company_import_desc">تلفن همراه و چوب در فهرست حوزه‌های وارداتی مجموعه قرار دارند.</p>
+            </article>
+            <article class="company-story-card">
+              <span class="company-story-icon"><i class="fas fa-compass" aria-hidden="true"></i></span>
+              <h3 data-i18n="company_consult_title">مشاوره بازرگانی</h3>
+              <p data-i18n="company_consult_desc">راهنمایی در امور گمرکی و بازارشناسی، بخشی از خدمات معرفی‌شده شرکت است.</p>
+            </article>
+          </div>
+          <div class="company-story-footnote"><i class="fas fa-circle-info" aria-hidden="true"></i><span data-i18n="company_footnote">برای دریافت اطلاعات دقیق درباره مشخصات کالا، مقدار سفارش و شرایط همکاری، درخواست خود را از طریق فرم تماس ارسال کنید.</span></div>
+        </div>
+      </div>
+    </section>
+
+        <section class="extra-section company-data-section"><div class="container"><div class="section-header"><span class="section-label" data-i18n="company_data_label">COMPANY PROFILE</span><h2 data-i18n="company_data_title">اطلاعات و سوابق شرکت</h2><p data-i18n="company_data_desc">نشانی دفتر و محل استقرار شرکت</p></div>
+      <div class="company-address"><div class="address-fa" data-i18n="company_address">ایران، تهران، بزرگراه چمران، خیابان سئول، سالن ۳۷A، خانه نوآوری و فناوری ایران (IHIT)، طبقه دوم، واحد ۹</div>
+      <div class="address-en" dir="ltr">Unit 9, 2nd Floor, IHIT, Hall 37A, Seoul Street, Chamran Highway, Tehran, Iran</div></div></div></section>
+    <div class="scroll-progress" aria-hidden="true"><span></span></div>
+    <div class="social-contact">
+      <button type="button" class="social-trigger" aria-label="شبکه‌های اجتماعی" data-i18n-aria="social_menu" aria-expanded="false"><i class="fas fa-comments"></i></button>
+      <div class="social-menu">
+        <a href="#" target="_blank" rel="noopener" aria-label="Instagram"><i class="fab fa-instagram"></i><span data-i18n="social_instagram">اینستاگرام</span></a>
+        <a href="#" target="_blank" rel="noopener" aria-label="Telegram"><i class="fab fa-telegram"></i><span data-i18n="social_telegram">تلگرام</span></a>
+        <a href="#" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i><span data-i18n="social_whatsapp">واتساپ</span></a>
+        <a href="#" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i><span data-i18n="social_linkedin">لینکدین</span></a>
+      </div>
+    </div>
+    <button id="backToTop" type="button" aria-label="بازگشت به بالا" data-i18n-aria="back_to_top"><i class="fas fa-arrow-up"></i></button>
+    
+    <div class="custom-cursor" aria-hidden="true"></div>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col" data-aos="fade-up">
+                    <h4>Pouya Tejarat Darya</h4>
+                    <p data-i18n="footer_desc">همراه مطمئن شما در مسیر توسعه و تجارت بین‌الملل.</p>
+                </div>
+                <div class="footer-col" data-aos="fade-up" data-aos-delay="100">
+                    <h4 data-i18n="footer_links">لینک‌های سریع</h4>
+                    <ul>
+                        <li><a href="#home" data-i18n="nav_home">خانه</a></li>
+                        <li><a href="#gallery" data-i18n="nav_gallery">گالری</a></li>
+                        <li><a href="#about" data-i18n="nav_about">درباره ما</a></li>
+                        <li><a href="#team" data-i18n="nav_team">اعضای تیم</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col" data-aos="fade-up" data-aos-delay="200">
+                    <h4 data-i18n="footer_contact">اطلاعات تماس</h4>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i> <span data-i18n="footer_address">تهران، بزرگراه چمران...</span></li>
+                        <li><i class="fas fa-phone"></i> <span dir="ltr">+98 21 9670 6715</span></li>
+                        <li><i class="fas fa-envelope"></i> info@pouyatdr.com</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom" data-aos="fade-up"><div id="connectionStatus" class="connection-status-inline" role="status" aria-live="polite"><i></i><span data-i18n="connection_online">در حال بررسی اتصال…</span></div>
+                <p data-i18n="footer_copy">© ۲۰۲۶ پویا تجارت. تمامی حقوق محفوظ است.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- اسکریپت‌ها -->
+    <div class="gallery-lightbox" id="galleryLightbox" hidden>
+      <button type="button" class="gallery-lightbox-close" id="galleryLightboxClose" aria-label="بستن" data-i18n-aria="lightbox_close"><i class="fas fa-times"></i></button>
+      <div class="gallery-lightbox-inner">
+        <img id="galleryLightboxImage" src="" alt="نمای بزرگ تصویر محصول" data-i18n-alt="gallery_expand">
+        <div class="gallery-lightbox-copy">
+          <span id="galleryLightboxCategory"></span>
+          <h3 id="galleryLightboxTitle"></h3>
+          <p id="galleryLightboxDesc"></p>
+          <a id="galleryLightboxLink" class="btn btn-outline" href="#contact" data-i18n="lightbox_section">درخواست اطلاعات محصول</a>
+        </div>
+      </div>
+    </div>
+
+    <script src="site-translations.js?v=5"></script>
+    <script src="script.js?v=5"></script>
+    <script src="enhancements.js?v=5"></script>
+</body>
+</html>
